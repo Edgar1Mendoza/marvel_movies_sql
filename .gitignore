@@ -1,0 +1,31 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# PostgreSQL
+*.sql.backup
+*.sql~
+*.dump
+*.backup
+pgdata/
+
+# Local environment and credentials
+.env
+.env.*
+*.env
+*.pem
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+*.swo
+
+# Logs and temporary files
+*.log
+logs/
+tmp/
+temp/
+*.tmp
